@@ -5,10 +5,10 @@ import React from 'react';
 import 'codemirror/lib/codemirror.css';
 import 'codemirror/theme/material.css';
 
-import styles from './CodeBlock.css';
+import './CodeBlock.css';
 
 const CodeBlock = ({ value }: any) => (
-  <div className={styles.CodeBlock}>
+  <div>
     <div
       className="CodeMirror CodeMirror-wrap cm-s-material"
       dangerouslySetInnerHTML={{ __html: value }}

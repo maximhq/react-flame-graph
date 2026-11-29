@@ -1,4 +1,6 @@
 [ignore]
+<PROJECT_ROOT>/node_modules/hermes-estree/.*
+<PROJECT_ROOT>/node_modules/hermes-parser/.*
 
 [include]
 

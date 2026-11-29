@@ -1,5 +1,5 @@
 This directory contains the source for [react-flame-graph.now.sh](https://react-flame-graph.now.sh).
-The website structure was created with [`create-react-app`](https://github.com/facebook/create-react-app), although it has since been ejected in order to add custom Webpack loaders.
+The website is built with [Vite](https://vite.dev). Two small local plugins in `vite/` strip Flow types and compile JSX in `src/*.js`, and render the example snippets in `src/code/` as pre-highlighted CodeMirror HTML.
 
 ## Local development
 
